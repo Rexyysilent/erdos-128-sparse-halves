@@ -14,6 +14,10 @@ edges. The conjectured bound of $n^2/50 = 0.020000\,n^2$ remains open in this wo
 
 The PDF and certificate archives are preserved byte for byte from the research checkpoint. The “private research draft” wording inside them records their original status. This public release invites independent scrutiny.
 
+## AI assistance
+
+This is an AI-assisted computational mathematics project prepared with OpenAI GPT-6.3 Astra. The assistant developed the argument, wrote the notes and the programs, and ran the checks. The certificate was later rerun in full, and parts of it were recalculated with separate code, using Anthropic's Claude Opus 5.6. No error was found, but the written proof has not been checked line by line, independently peer reviewed or verified in a proof assistant.
+
 ## How the argument fits together
 
 Write $p=2e(G)/n^2$. The draft first works with fractional vertex weights of total mass $n/2$.
